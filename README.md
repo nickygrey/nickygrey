@@ -8,10 +8,11 @@ Junior Full Stack Developer for **1X by Nosa-Odia**, and a photographer and cine
 
 ## Selected work
 
+- **[LAMPS](https://lamps.lu)**: a shared map of public art in Luxembourg, with photos and stories, for Lëtz Art ASBL. React, Leaflet and Supabase, with accounts and moderation.
 - **[Artistic-portfolio](https://github.com/nickygrey/Artistic-portfolio)**: my photography site. Astro, plain CSS, GSAP, Lenis and WebGL, in English, French and German.
 - **[nlp-interactive-guide](https://github.com/nickygrey/nlp-interactive-guide)**: 15 interactive sandboxes explaining NLP, from tokenization to Transformer self-attention.
 - **[showcase](https://github.com/nickygrey/showcase)**: an interactive dashboard of my development projects.
-- **[Advanced-blockchain.py](https://github.com/nickygrey/Advanced-blockchain.py)**: a cryptocurrency in Python with ECDSA wallets, UTXO transactions, proof of work and a REST API.
+- **[Advanced-blockchain.py](https://github.com/nickygrey/Advanced-blockchain.py)**: a learning project: a cryptocurrency in Python with ECDSA wallets, UTXO transactions, proof of work and a REST API.
 
 ## Digital Learning Hub
 
