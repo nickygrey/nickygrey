@@ -1,5 +1,7 @@
 # Vyacheslav Plotnikov
 
+**I bring an artist's eye to technical problems.**
+
 Junior Full Stack Developer for **1X by Nosa-Odia**, and a photographer and cinematographer based in Luxembourg. I build fast, hand-crafted websites and interactive pieces, and I'm specialising in Data Science at the Digital Learning Hub's AI Academy.
 
 **[nickygrey.com](https://nickygrey.com)** · [Project showcase](https://nickygrey.github.io/showcase/)
@@ -13,7 +15,7 @@ Junior Full Stack Developer for **1X by Nosa-Odia**, and a photographer and cine
 
 ## Digital Learning Hub
 
-I'm in the AI Academy at the Digital Learning Hub in Luxembourg, specialising in **Data Science**: applied AI and data-driven solutions. I've completed my capstone project for **BCE**.
+I'm in the AI Academy at the Digital Learning Hub in Luxembourg, specialising in **Data Science**: applied AI and data-driven solutions. I've completed my capstone project for **Broadcasting Centre Europe (BCE)**.
 
 Coursework:
 
