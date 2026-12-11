@@ -1,0 +1,25 @@
+# Vyacheslav Plotnikov
+
+Junior Full Stack Developer for **1X by Nosa-Odia**, and a photographer and cinematographer based in Luxembourg. I build fast, hand-crafted websites and interactive pieces, and I'm working my way through machine learning and AI.
+
+**[nickygrey.com](https://nickygrey.com)** · [Project showcase](https://nickygrey.github.io/showcase/)
+
+## Selected work
+
+- **[Artistic-portfolio](https://github.com/nickygrey/Artistic-portfolio)**: my photography site. Astro, plain CSS, GSAP, Lenis and WebGL, in English, French and German.
+- **[nlp-interactive-guide](https://github.com/nickygrey/nlp-interactive-guide)**: 15 interactive sandboxes explaining NLP, from tokenization to Transformer self-attention.
+- **[showcase](https://github.com/nickygrey/showcase)**: an interactive dashboard of my development projects.
+- **[Advanced-blockchain.py](https://github.com/nickygrey/Advanced-blockchain.py)**: a cryptocurrency in Python with ECDSA wallets, UTXO transactions, proof of work and a REST API.
+
+## Digital Learning Hub
+
+Coursework from the Digital Learning Hub in Luxembourg:
+
+- **[dlh-shell](https://github.com/nickygrey/dlh-shell)**: shell and permissions
+- **[dlh-higher_level_programming](https://github.com/nickygrey/dlh-higher_level_programming)**: Python, from basics to classes and serialization
+- **[dlh-machine_learning](https://github.com/nickygrey/dlh-machine_learning)**: the maths and pipelines behind ML
+- **[dlh-modern_ai](https://github.com/nickygrey/dlh-modern_ai)**: data analysis, machine learning and deep learning
+
+## Tools
+
+Astro · TypeScript · Python · Lenis · GSAP · WebGL · DaVinci Resolve
